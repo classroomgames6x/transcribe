@@ -1,0 +1,5 @@
+{
+  "name": "TranscribeAI",
+  "description": "A world-class AI transcription and analysis platform. Upload large audio files, get instant transcriptions, summaries, translations, and chat with your recordings using advanced Gemini AI.",
+  "requestFramePermissions": []
+}
